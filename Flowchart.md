@@ -95,6 +95,7 @@ graph TD
     end
 
     subgraph separationAnalysis
+        AY --> DA
         CE --> DA[Analizar separaciones LoA]
         DA --> DB[Analizar separaciones RADAR]
         DB --> DC[Analizar separaciones Wake]
